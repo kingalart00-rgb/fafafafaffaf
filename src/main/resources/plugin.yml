@@ -1,0 +1,6 @@
+name: FFADeathSpectator
+version: '1.0.0'
+main: net.ffa.deathspectator.FFADeathSpectatorPlugin
+api-version: '1.21'
+description: After death, puts the player in spectator, counts down, then sends them to spawn.
+softdepend: [Essentials]

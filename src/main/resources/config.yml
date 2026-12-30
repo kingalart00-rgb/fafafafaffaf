@@ -1,0 +1,24 @@
+# FFA Death Spectator configuration
+
+# Seconds the player spends in spectator mode after dying, before being sent to spawn.
+spectator-time: 5
+
+# Command run as CONSOLE to send the player to spawn.
+# The player's name is added at the end automatically. Use {player} to place it yourself.
+# Example: "spawn" -> runs "spawn <name>"  (EssentialsX supports this)
+spawn-command: "spawn"
+
+# true  = show the countdown on the action bar every second
+# false = wait silently for spectator-time seconds
+enable-countdown: true
+
+# true  = switch the player back to SURVIVAL after they reach spawn
+# false = leave them in SPECTATOR after teleport
+return-to-survival: true
+
+# Messages. Supports & color codes. {seconds} is replaced with the remaining time.
+messages:
+  death: "&cYou died! Returning to spawn in {seconds} seconds..."
+  countdown: "&eReturning to spawn in &c{seconds}&e..."
+  returned: "&aYou have been returned to spawn."
+  spawn-failed: "&cCould not teleport you to spawn. Please use /spawn."
